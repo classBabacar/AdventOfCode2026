@@ -1,2 +1,3 @@
 # AdventOfCode2026
-# AdventOfCode2026
+
+### Day 1: https://adventofcode.com/2026/day/1
